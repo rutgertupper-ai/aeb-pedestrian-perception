@@ -1,0 +1,12 @@
+{
+  "model_name": "pd-net",
+  "model_version": "1.0.0",
+  "architecture": "single-stage anchor-free detector, ResNet-18 backbone, INT8",
+  "input": "1920x1080 RGB, front camera FC-GEN3",
+  "training_dataset": "synthetic-train-split (data/synthetic/dataset_manifest.csv)",
+  "score_threshold": 0.35,
+  "nms_iou": 0.5,
+  "ood_energy_threshold": -4.0,
+  "sha256": "122c3b7f802d1d1c9ae3979eb64602b7bfdb52699d477ddb92c38a7e5f5e6e51",
+  "signature": "25aeca76bca7bb0e36f3a3ab9c0202b4f023227b7b6c290c141d3fdcb5365bb2"
+}
