@@ -1,0 +1,10 @@
+scenario_id,description,lighting,ego_speed_kph,runs
+CPFA-50-D,"Adult crossing from far side, 50% impact point",day,40,400
+CPNA-25-D,"Adult crossing from near side, 25% impact point",day,30,400
+CPNA-75-D,"Adult crossing from near side, 75% impact point",day,50,400
+CPLA-50-D,"Adult walking longitudinally in lane, 50% overlap",day,60,400
+CPNC-50-D,Child running from behind parked cars,day,30,300
+CPFA-50-N,"Adult crossing from far side, street-lit",night_lit,40,300
+CPNA-25-N,"Adult crossing from near side, unlit road",night_unlit,30,300
+CPLA-50-N,"Adult walking longitudinally, unlit road",night_unlit,50,300
+CPNC-50-N,"Child running from behind parked cars, street-lit",night_lit,30,200

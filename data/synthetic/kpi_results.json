@@ -1,0 +1,98 @@
+{
+  "model_version": "pd-net 1.0.0",
+  "dataset": "synthetic-test-split",
+  "scenarios": [
+    {
+      "scenario_id": "CPFA-50-D",
+      "description": "Adult crossing from far side, 50% impact point",
+      "lighting": "day",
+      "ego_speed_kph": 40,
+      "runs": 400,
+      "detected": 399,
+      "recall": 0.9975
+    },
+    {
+      "scenario_id": "CPNA-25-D",
+      "description": "Adult crossing from near side, 25% impact point",
+      "lighting": "day",
+      "ego_speed_kph": 30,
+      "runs": 400,
+      "detected": 399,
+      "recall": 0.9975
+    },
+    {
+      "scenario_id": "CPNA-75-D",
+      "description": "Adult crossing from near side, 75% impact point",
+      "lighting": "day",
+      "ego_speed_kph": 50,
+      "runs": 400,
+      "detected": 398,
+      "recall": 0.995
+    },
+    {
+      "scenario_id": "CPLA-50-D",
+      "description": "Adult walking longitudinally in lane, 50% overlap",
+      "lighting": "day",
+      "ego_speed_kph": 60,
+      "runs": 400,
+      "detected": 399,
+      "recall": 0.9975
+    },
+    {
+      "scenario_id": "CPNC-50-D",
+      "description": "Child running from behind parked cars",
+      "lighting": "day",
+      "ego_speed_kph": 30,
+      "runs": 300,
+      "detected": 294,
+      "recall": 0.98
+    },
+    {
+      "scenario_id": "CPFA-50-N",
+      "description": "Adult crossing from far side, street-lit",
+      "lighting": "night_lit",
+      "ego_speed_kph": 40,
+      "runs": 300,
+      "detected": 296,
+      "recall": 0.9867
+    },
+    {
+      "scenario_id": "CPNA-25-N",
+      "description": "Adult crossing from near side, unlit road",
+      "lighting": "night_unlit",
+      "ego_speed_kph": 30,
+      "runs": 300,
+      "detected": 289,
+      "recall": 0.9633
+    },
+    {
+      "scenario_id": "CPLA-50-N",
+      "description": "Adult walking longitudinally, unlit road",
+      "lighting": "night_unlit",
+      "ego_speed_kph": 50,
+      "runs": 300,
+      "detected": 294,
+      "recall": 0.98
+    },
+    {
+      "scenario_id": "CPNC-50-N",
+      "description": "Child running from behind parked cars, street-lit",
+      "lighting": "night_lit",
+      "ego_speed_kph": 30,
+      "runs": 200,
+      "detected": 196,
+      "recall": 0.98
+    }
+  ],
+  "shadow_mode": {
+    "fleet_km": 4200000,
+    "false_activations": 3,
+    "false_activations_per_1e6_km": 0.714
+  },
+  "latency_ms": {
+    "p50": 61.4,
+    "p95": 78.9,
+    "p99": 88.2,
+    "max": 97.5
+  }
+}
