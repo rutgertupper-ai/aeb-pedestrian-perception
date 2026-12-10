@@ -1,0 +1,10 @@
+[project]
+name = "aeb-pedestrian-perception"
+version = "1.0.0"
+description = "Synthetic AEB pedestrian detection subsystem (Ketryx demo)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+junit_family = "xunit1"
+addopts = "-ra"
